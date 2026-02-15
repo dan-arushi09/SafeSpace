@@ -1,0 +1,57 @@
+  <!DOCTYPE html>
+  <html lang="en" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SafeSpace | Explore Stories</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('safespace-theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/darkmode.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  </head>
+  <body id="explore">
+    <header>
+      <h1>🧭 Explore Stories</h1>
+      <div id="navbar-container"></div>
+      <button id="dark-toggle" class="dark-toggle">🌙</button>
+    </header>
+
+    <main>
+      <section>
+
+        <article class="thread">
+          <h3>Emma's Journey</h3>
+          <p>Emma shares her experience of overcoming gender-based social anxiety and rediscovering her strength through journaling, mindfulness, and support groups.</p>
+          <a class="story-link" href="emma.html">📖 Continue..</a>
+        </article>
+
+        <article class="thread">
+          <h3>Ravi's Breakthrough</h3>
+          <p>Ravi reflects on their path from isolation to empowerment through community, breathing techniques, and becoming a mentor.</p>
+          <a class="story-link" href="ravi.html">📖 Continue..</a>
+        </article>
+
+      </section>
+    </main>
+
+    <script>
+      window.addEventListener('DOMContentLoaded', () => {
+        document.body.classList.add('fade-in');
+      });
+    </script>
+
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/theme.js"></script>
+  </body>
+  </html>

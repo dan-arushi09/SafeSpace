@@ -1,0 +1,62 @@
+<!-- File: index.html -->
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeSpace | Welcome</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('safespace-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/darkmode.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body id="index">
+  <header>
+    <h1>🛟 SafeSpace</h1>
+    <div id="navbar-container"></div>
+    <button id="dark-toggle" class="dark-toggle">🌙</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome to SafeSpace</h2>
+      <p>A gender-aware mental wellness platform where everyone is heard and supported.</p>
+      <button onclick="location.href='explore.html'">🧭 Explore Stories</button>
+      <button onclick="location.href='community.html'">👥 Join Community</button>
+      <div>
+        <select id="gender-select">
+          <option value="">Select Gender</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="lesbian">Lesbian</option>
+          <option value="gay">Gay</option>
+          <option value="bisexual">Bisexual</option>
+          <option value="queer">Queer</option>
+          <option value="nonbinary">Non-binary</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+    });
+  </script>
+
+  <script src="assets/js/navbar.js"></script>
+  <script src="assets/js/theme.js"></script>
+</body>
+</html>

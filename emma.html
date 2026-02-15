@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeSpace | Emma's Journey</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('safespace-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" >
+  <link rel="stylesheet" href="assets/css/darkmode.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body id="emma">
+  <header>
+    <h1>🌿 Emma's Journey</h1>
+    <div id="navbar-container"></div>
+    <button id="dark-toggle" class="dark-toggle">🌙</button>
+  </header>
+
+  <main>
+    <section>
+      <p>I still remember the weight I used to carry walking into any crowded space. I would shrink into myself, afraid to speak too loudly, to take up too much space. Being a woman in a world that often expected me to be quiet, agreeable, and small — it gnawed at me for years.</p>
+      
+      <p>My social anxiety didn’t just stem from crowded rooms. It came from years of being talked over, dismissed, or judged just for expressing how I felt. Eventually, I stopped trying. I avoided gatherings, skipped classes, and even distanced myself from friends who didn’t understand. I felt invisible, but also terrified of being seen.</p>
+      
+      <p>What started to help me was journaling. I joined an online journaling challenge on a wellness blog, and it completely changed how I processed things. I wrote everything — the fear, the shame, the small victories, the moments of peace. Giving a name to my thoughts gave me power over them.</p>
+      
+      <p>I also began exploring mindfulness through a free app that introduced me to deep breathing and visualization. At first, I could barely sit still for a minute. But little by little, I learned how to quiet my mind, even in moments of panic.</p>
+      
+      <p>One of the biggest turning points came when I connected with a small community forum for women dealing with anxiety. Reading their stories, and sharing mine, made me feel like I wasn’t broken — just growing.</p>
+      
+      <p>Now, I lead my own journaling circle every Sunday with friends I’ve met along the way. I still have bad days, but I don’t feel powerless anymore. I’ve found my voice — and I’m not afraid to use it.</p>
+    </section>
+  </main>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+    });
+  </script>
+
+  <script src="assets/js/navbar.js"></script>
+  <script src="assets/js/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeSpace | About</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('safespace-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/darkmode.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body id="about">
+  <header>
+    <h1>ℹ️ About</h1>
+    <div id="navbar-container"></div>
+    <button id="dark-toggle" class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>About SafeSpace</h2>
+      <p><strong>SafeSpace</strong> is a static simulation of a gender-aware mental wellness platform. Our mission is to foster inclusion, safety, and support for individuals of all gender identities, providing a space to explore stories, share experiences, and access mental health resources.</p>
+    </section>
+
+    <section>
+      <h2>Why SafeSpace?</h2>
+      <ul>
+        <li>🏳️‍🌈 Inclusive and gender-aware by design</li>
+        <li>🧠 Promotes mental well-being and expression</li>
+        <li>🌍 Emphasizes global and local mental health support</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Our Global Goals 🌐</h2>
+      <ul>
+        <li><strong>SDG 3:</strong> Ensure healthy lives and promote well-being for all at all ages</li>
+        <li><strong>SDG 5:</strong> Achieve gender equality and empower all women and girls</li>
+        <li><strong>SDG 10:</strong> Reduce inequality within and among countries</li>
+        <li><strong>SDG 16:</strong> Promote peaceful and inclusive societies for sustainable development</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+    });
+  </script>
+
+  <script src="assets/js/navbar.js"></script>
+  <script src="assets/js/theme.js"></script>
+</body>
+</html>

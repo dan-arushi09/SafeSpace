@@ -1,0 +1,87 @@
+/* File: assets/css/darkmode.css */
+
+html.dark, html.dark body {
+  background: #121212;
+  color: #f0f0f0;
+}
+
+html.dark main {
+  background-color: #121212;
+}
+
+html.dark header {
+  background: linear-gradient(90deg,  #1e3c72, #2a5298);
+  color: #fff;
+}
+
+html.dark .nav-link {
+  color: #ddd;
+}
+
+html.dark .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+html.dark section {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+html.dark section h2,
+html.dark section li,
+html.dark section p {
+  color: #f0f0f0;
+}
+
+html.dark a {
+  color: #80deea;
+}
+
+html.dark a:hover {
+  color: #4dd0e1;
+}
+
+html.dark input,
+html.dark select {
+  background: #2a2a2a;
+  color: #fff;
+}
+
+html.dark button {
+  background-color: #fff;
+  color: #000;
+}
+
+html.dark button:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+html.dark .thread {
+  background-color: #2a2a2a;
+  border-left-color: #03dac6;
+}
+
+
+/* --- Community Cards in Dark Mode --- */
+html.dark .community-card {
+  background-color: #232323; /* Slightly lighter than #1e1e1e */
+  color: #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Links inside dark cards */
+html.dark .community-card a {
+  color: #66d9ef;
+}
+
+html.dark .community-card a:hover {
+  color: #aeefff;
+}
+
+/* --- Banner in Dark Mode --- */
+html.dark .banner {
+  background-color: #263238;
+  color: #80dfff;
+}

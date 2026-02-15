@@ -1,0 +1,70 @@
+<!-- File: resources.html -->
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeSpace | Resources</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('safespace-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/darkmode.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body id="resources">
+  <header>
+    <h1>📚 Resources</h1>
+    <div id="navbar-container"></div>
+    <button id="dark-toggle" class="dark-toggle">🌙</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Emergency Helplines</h2>
+      <ul>
+        <li><strong>India:</strong> Call - 915298XXXX</li>
+        <li><strong>Global:</strong> <a href="https://www.befrienders.org/" target="_blank">Befrienders Worldwide</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Self-help Tools</h2>
+      <ul>
+        <li><a href="#">📝 Daily Journal Template</a></li>
+        <li><a href="#">🧘 Mindfulness Videos</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Therapy Platforms</h2>
+      <ul>
+        <li><a href="https://www.betterhelp.com" target="_blank">BetterHelp</a></li>
+        <li><a href="https://www.talkspace.com" target="_blank">Talkspace</a></li>
+        <li><a href="https://www.7cups.com/" target="_blank">7️ Cups</a></li>
+        <li><a href="https://healthunlocked.com/" target="_blank">HealthUnlocked</a></li>
+        <li><a href="https://www.blahtherapy.com/" target="_blank">BlahTherapy</a></li>
+        <li><a href="https://www.mhanational.org/" target="_blank">Mental Health America</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+    });
+  </script>
+
+  <script src="assets/js/navbar.js"></script>
+  <script src="assets/js/theme.js"></script>
+</body>
+</html>

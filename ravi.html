@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeSpace | Ravi's Breakthrough</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('safespace-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/darkmode.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body id="ravi">
+  <header>
+    <h1>🌿 Ravi's Breakthrough</h1>
+    <div id="navbar-container"></div>
+    <button id="dark-toggle" class="dark-toggle">🌓</button>
+  </header>
+
+  <main>
+    <section>
+      <p>For most of my life, I felt like I didn’t fit. Not in the classroom, not at home, and certainly not in conversations that always insisted on binary definitions of who we are. I identify as non-binary, and I can't count how many times I’ve had to explain, defend, or justify my existence.</p>
+        
+      <p>After being laughed at during a local support meeting — a place I thought would understand — I shut down. I stopped trying. I pulled away from everyone. Isolation became easier than constantly having to explain myself.</p>
+      
+      <p>It was during a sleepless night that I stumbled upon a Reddit thread for queer individuals dealing with anxiety. I didn’t even post at first — just read. But something about seeing others’ honesty made me feel less alone.</p>
+      
+      <p>I started trying some of the grounding exercises people recommended — things like the 5-4-3-2-1 technique, deep belly breathing, even progressive muscle relaxation. They didn’t “fix” me overnight, but they gave me something to hold onto.</p>
+      
+      <p>Later, I joined a small online peer support group that met weekly over video chat. We’d just talk — no pressure to explain or educate. It was a space where I didn’t feel like I had to justify my identity. Slowly, I began to open up again.</p>
+      
+      <p>Today, I’m part of a volunteer-led mentorship network for LGBTQIA+ youth. I check in on people who feel like I used to — lost, anxious, and misunderstood. And every time someone says, “I thought I was the only one,” I remember just how far I’ve come.</p>
+    </section>
+  </main>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('fade-in');
+    });
+  </script>
+
+  <script src="assets/js/navbar.js"></script>
+  <script src="assets/js/theme.js"></script>
+</body>
+</html>
